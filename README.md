@@ -18,8 +18,8 @@ Aplicación web desarrollada con **Laravel 11** para la gestión eficiente de ta
 
 1. **Clonar el proyecto:**
    ```bash
-   git clone https://github.com/carlosbotero22/Gesti-n-tareas-Prueba-T-cnica-.git
-   cd Gesti-n-tareas-Prueba-T-cnica-
+   git clone https://github.com/carlosbotero22/Gestion-de-Tareas.git
+   cd Gestion-de-Tareas
 
 
 2. **Instalar dependencias:**
