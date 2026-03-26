@@ -30,12 +30,16 @@ Aplicación web desarrollada con **Laravel 11** para la gestión eficiente de ta
 
 3. **Configurar y Ejecutar:**
 
-   cp .env.example .env && php artisan key:generate
+   # Crear archivo de entorno y generar clave
+   cp .env.example .env
+   php artisan key:generate
 
-   Configurar Mailtrap en el .env.
+   # Configurar Mailtrap en el .env (MAIL_USERNAME y MAIL_PASSWORD)
 
+   # Ejecutar migraciones (Escribir 'yes' cuando pregunte si desea crear la base de datos SQLite)
    php artisan migrate:fresh --seed
 
+   # Iniciar servidor
    php artisan serve
 
 
