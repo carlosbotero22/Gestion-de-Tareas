@@ -18,10 +18,28 @@ Aplicación web desarrollada con **Laravel 11** para la gestión eficiente de ta
 
 1. **Clonar el proyecto:**
    ```bash
-   git clone [URL_DE_TU_REPOSITORIO]
-   cd gestion-tareas
+   git clone https://github.com/carlosbotero22/Gesti-n-tareas-Prueba-T-cnica-.git
+   cd Gesti-n-tareas-Prueba-T-cnica-
+
 
 2. **Instalar dependencias:**
    ```bash
    composer install
    npm install && npm run build
+
+
+3. **Configurar y Ejecutar:**
+
+   cp .env.example .env && php artisan key:generate
+
+   Configurar Mailtrap en el .env.
+
+   php artisan migrate:fresh --seed
+
+   php artisan serve
+
+
+🔑 **Acceso de Prueba**
+
+   Usuario: test@example.com
+   Password: password
